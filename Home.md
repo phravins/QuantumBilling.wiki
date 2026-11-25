@@ -1,4 +1,9 @@
-# QuantumBilling
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/phravins/QuantumBilling/main/docs/assets/logo-dark.svg">
+    <img src="https://raw.githubusercontent.com/phravins/QuantumBilling/main/docs/assets/logo-light.svg" alt="QuantumBilling" width="340">
+  </picture>
+</p>
 
 **Free, open-source billing for small and medium businesses.** QuantumBilling raises India GST invoices, e-invoices and e-way bills, or VAT invoices for the UAE, Saudi Arabia, Bahrain, Oman, the UK and the EU. It runs on a server you control, and your records stay in your own PostgreSQL database.
 
@@ -47,3 +52,10 @@ There's an [11-minute walkthrough video](https://github.com/phravins/QuantumBill
 - [Beginner issues (`level 1`)](https://github.com/phravins/QuantumBilling/issues?q=is%3Aissue+is%3Aopen+label%3A%22level+1%22)
 - [CONTRIBUTING.md](https://github.com/phravins/QuantumBilling/blob/main/CONTRIBUTING.md)
 - [Code Social Discord](https://discord.gg/MSTNyRSPYW): the QuantumBilling post in **#find-a-project**
+
+## Questions
+
+Email [phravin@icloud.com](mailto:phravin@icloud.com) with any questions about QuantumBilling.
+
+- **Contributing questions:** ask on the issue or on Discord, so others can learn from the answers.
+- **Security problems:** report them privately from the repository's **Security** tab.
